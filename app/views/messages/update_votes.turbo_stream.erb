@@ -1,0 +1,3 @@
+<%= turbo_stream.update((dom_id @message, :like), "Likes: #{@message.cached_scoped_like_votes_up}") %>
+<%= turbo_stream.update((dom_id @message, :dislike), "Dislikes: #{@message.cached_scoped_like_votes_down}") %>
+<%= turbo_stream.update(((dom_id @message, :votes_icons)), partial: "messages/votes_icons", locals: { message: @message }) %>

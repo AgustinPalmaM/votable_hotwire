@@ -1,0 +1,9 @@
+<div id="<%= dom_id message %>" class="w-full sm:w-auto my-5 space-y-5">
+  <div>
+    <strong class="block font-medium mb-1">Body:</strong>
+    <%= message.body %>
+  </div>
+  <div class="flex gap-6" id="<%= (dom_id message, :votes_icons) %>">
+    <%= render "messages/votes_icons", message: message %>
+  </div>
+</div>

@@ -1,0 +1,3 @@
+<%= link_to bookmark_message_path(message), data: { turbo_method: :patch } do %>
+  <%= image_tag((current_user.voted_up_on? message, vote_scope: "bookmark") ? "bookmark_on.svg" : "bookmark_off.svg", class: "absolute top-0 right-0 w-6 h-6") %>
+<% end %>
